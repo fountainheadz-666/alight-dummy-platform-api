@@ -1,0 +1,651 @@
+{
+  "dataAssignments": [
+    {"prsnIntnId": "999999999",
+    "planId": 3500,
+    "planBrndCd": "MDCL",
+    "trnsId": 4030,
+    "initialValue":
+        {
+         "contextId": 4004,
+         "actualOptid": 3501,
+         "actualCoverageCategory": 20,
+         "actualcoverageId": 3501,
+         "actualPriceAmount": 500.00
+        },
+     "finalAssignedValue":{
+        "contextId": 4007,
+        "actualOptid": 3503,
+        "actualCoverageCategory": 24,
+        "actualcoverageId": 3503,
+        "actualPriceAmount": 1000.00
+    },
+    "updatedContextValue":[{
+        "contextId": 4004,
+        "dataAssignmentId": 10001,
+        "dataAssignmentModule": "BA4BJ320",
+         "actualOptid": 3503,
+         "actualCoverageCategory": 20,
+         "actualcoverageId": 3501,
+         "actualPriceAmount": 500.00
+        },
+        {
+        "contextId": 4004,
+        "dataAssignmentId": 10002,
+        "dataAssignmentModule": "BA4BJ350",
+         "actualOptid": 3503,
+         "actualCoverageCategory": 24,
+         "actualcoverageId": 3501,
+         "actualPriceAmount": 500.00
+        },
+        {
+        "contextId": 4004,
+        "dataAssignmentId": 10003,
+        "dataAssignmentModule": "BA4BJ351",
+         "actualOptid": 3503,
+         "actualCoverageCategory": 24,
+         "actualcoverageId": 3503,
+         "actualPriceAmount": 500.00
+        },
+        {
+        "contextId": 4005,
+        "dataAssignmentId": 10004,
+        "dataAssignmentModule": "BA4BJ346",
+         "actualOptid": 3503,
+         "actualCoverageCategory": 24,
+         "actualcoverageId": 3503,
+         "actualPriceAmount": 1000.00
+        }
+    
+    ]
+    
+},
+{"prsnIntnId": "999999999",
+    "planId": 1000,
+    "planBrndCd": "DNTL",
+    "trnsId": 1000,
+    "initialValue":
+        {
+         "contextId": 4004,
+         "actualOptid": 1001,
+         "actualCoverageCategory": 20,
+         "actualcoverageId": 1001,
+         "actualPriceAmount": 300.00
+        },
+     "finalAssignedValue":{
+        "contextId": 4007,
+        "actualOptid": 1003,
+        "actualCoverageCategory": 24,
+        "actualcoverageId": 1003,
+        "actualPriceAmount": 700.00
+    },
+    "updatedContextValue":[{
+        "contextId": 4004,
+        "dataAssignmentId": 10001,
+        "dataAssignmentModule": "BA4BJ320",
+         "actualOptid": 1003,
+         "actualCoverageCategory": 20,
+         "actualcoverageId": 1003,
+         "actualPriceAmount": 300.00
+        },
+        {
+        "contextId": 4004,
+        "dataAssignmentId": 10002,
+        "dataAssignmentModule": "BA4BJ350",
+         "actualOptid": 1003,
+         "actualCoverageCategory": 24,
+         "actualcoverageId": 1003,
+         "actualPriceAmount": 600.00
+        },
+        {
+        "contextId": 4004,
+        "dataAssignmentId": 10003,
+        "dataAssignmentModule": "BA4BJ351",
+         "actualOptid": 1003,
+         "actualCoverageCategory": 24,
+         "actualcoverageId": 1005,
+         "actualPriceAmount": 500.00
+        },
+        {
+        "contextId": 4005,
+        "dataAssignmentId": 10004,
+        "dataAssignmentModule": "BA4BJ346",
+         "actualOptid": 1003,
+         "actualCoverageCategory": 50,
+         "actualcoverageId": 1005,
+         "actualPriceAmount": 700.00
+        }
+    
+    ]
+    
+},
+{"prsnIntnId": "888888888",
+    "planId": 3500,
+    "planBrndCd": "MDCL",
+    "trnsId": 4030,
+    "initialValue":
+        {
+         "contextId": 4004,
+         "actualOptid": 3501,
+         "actualCoverageCategory": 20,
+         "actualcoverageId": 3501,
+         "actualPriceAmount": 500.00
+        },
+     "finalAssignedValue":{
+        "contextId": 4007,
+        "actualOptid": 3503,
+        "actualCoverageCategory": 24,
+        "actualcoverageId": 3503,
+        "actualPriceAmount": 1000.00
+    },
+    "updatedContextValue":[{
+        "contextId": 4004,
+        "dataAssignmentId": 10001,
+        "dataAssignmentModule": "BA4BJ320",
+         "actualOptid": 3503,
+         "actualCoverageCategory": 20,
+         "actualcoverageId": 3501,
+         "actualPriceAmount": 500.00
+        },
+        {
+        "contextId": 4004,
+        "dataAssignmentId": 10002,
+        "dataAssignmentModule": "BA4BJ350",
+         "actualOptid": 3503,
+         "actualCoverageCategory": 24,
+         "actualcoverageId": 3501,
+         "actualPriceAmount": 500.00
+        },
+        {
+        "contextId": 4004,
+        "dataAssignmentId": 10003,
+        "dataAssignmentModule": "BA4BJ351",
+         "actualOptid": 3503,
+         "actualCoverageCategory": 24,
+         "actualcoverageId": 3503,
+         "actualPriceAmount": 500.00
+        },
+        {
+        "contextId": 4005,
+        "dataAssignmentId": 10004,
+        "dataAssignmentModule": "BA4BJ346",
+         "actualOptid": 3503,
+         "actualCoverageCategory": 24,
+         "actualcoverageId": 3503,
+         "actualPriceAmount": 1000.00
+        }
+    
+    ]
+    
+},
+{"prsnIntnId": "666666666",
+    "planId": 3500,
+    "planBrndCd": "MDCL",
+    "trnsId": 4030,
+    "initialValue":
+        {
+         "contextId": 4004,
+         "actualOptid": 3501,
+         "actualCoverageCategory": 20,
+         "actualcoverageId": 3501,
+         "actualPriceAmount": 500.00
+        },
+     "finalAssignedValue":{
+        "contextId": 4007,
+        "actualOptid": 3503,
+        "actualCoverageCategory": 24,
+        "actualcoverageId": 3503,
+        "actualPriceAmount": 1000.00
+    },
+    "updatedContextValue":[{
+        "contextId": 4004,
+        "dataAssignmentId": 10001,
+        "dataAssignmentModule": "BA4BJ320",
+         "actualOptid": 3503,
+         "actualCoverageCategory": 20,
+         "actualcoverageId": 3501,
+         "actualPriceAmount": 500.00
+        },
+        {
+        "contextId": 4004,
+        "dataAssignmentId": 10002,
+        "dataAssignmentModule": "BA4BJ350",
+         "actualOptid": 3503,
+         "actualCoverageCategory": 24,
+         "actualcoverageId": 3501,
+         "actualPriceAmount": 500.00
+        },
+        {
+        "contextId": 4004,
+        "dataAssignmentId": 10003,
+        "dataAssignmentModule": "BA4BJ351",
+         "actualOptid": 3503,
+         "actualCoverageCategory": 24,
+         "actualcoverageId": 3503,
+         "actualPriceAmount": 500.00
+        },
+        {
+        "contextId": 4005,
+        "dataAssignmentId": 10004,
+        "dataAssignmentModule": "BA4BJ346",
+         "actualOptid": 3503,
+         "actualCoverageCategory": 24,
+         "actualcoverageId": 3503,
+         "actualPriceAmount": 1000.00
+        }
+    
+    ]
+    },
+{"prsnIntnId": "888888888",
+    "planId": 3500,
+    "planBrndCd": "MDCL",
+    "trnsId": 4030,
+    "initialValue":
+        {
+         "contextId": 4004,
+         "actualOptid": 3501,
+         "actualCoverageCategory": 20,
+         "actualcoverageId": 3501,
+         "actualPriceAmount": 500.00
+        },
+     "finalAssignedValue":{
+        "contextId": 4007,
+        "actualOptid": 3503,
+        "actualCoverageCategory": 24,
+        "actualcoverageId": 3503,
+        "actualPriceAmount": 1000.00
+    },
+    "updatedContextValue":[{
+        "contextId": 4004,
+        "dataAssignmentId": 10001,
+        "dataAssignmentModule": "BA4BJ320",
+         "actualOptid": 3503,
+         "actualCoverageCategory": 20,
+         "actualcoverageId": 3501,
+         "actualPriceAmount": 500.00
+        },
+        {
+        "contextId": 4004,
+        "dataAssignmentId": 10002,
+        "dataAssignmentModule": "BA4BJ350",
+         "actualOptid": 3503,
+         "actualCoverageCategory": 24,
+         "actualcoverageId": 3501,
+         "actualPriceAmount": 500.00
+        },
+        {
+        "contextId": 4004,
+        "dataAssignmentId": 10003,
+        "dataAssignmentModule": "BA4BJ351",
+         "actualOptid": 3503,
+         "actualCoverageCategory": 24,
+         "actualcoverageId": 3503,
+         "actualPriceAmount": 500.00
+        },
+        {
+        "contextId": 4005,
+        "dataAssignmentId": 10004,
+        "dataAssignmentModule": "BA4BJ346",
+         "actualOptid": 3503,
+         "actualCoverageCategory": 24,
+         "actualcoverageId": 3503,
+         "actualPriceAmount": 1000.00
+        }
+    
+    ]
+    
+},
+{"prsnIntnId": "555555555",
+    "planId": 3500,
+    "planBrndCd": "MDCL",
+    "trnsId": 4030,
+    "initialValue":
+        {
+         "contextId": 4004,
+         "actualOptid": 3501,
+         "actualCoverageCategory": 20,
+         "actualcoverageId": 3501,
+         "actualPriceAmount": 500.00
+        },
+     "finalAssignedValue":{
+        "contextId": 4007,
+        "actualOptid": 3503,
+        "actualCoverageCategory": 24,
+        "actualcoverageId": 3503,
+        "actualPriceAmount": 1000.00
+    },
+    "updatedContextValue":[{
+        "contextId": 4004,
+        "dataAssignmentId": 10001,
+        "dataAssignmentModule": "BA4BJ320",
+         "actualOptid": 3503,
+         "actualCoverageCategory": 20,
+         "actualcoverageId": 3501,
+         "actualPriceAmount": 500.00
+        },
+        {
+        "contextId": 4004,
+        "dataAssignmentId": 10002,
+        "dataAssignmentModule": "BA4BJ350",
+         "actualOptid": 3503,
+         "actualCoverageCategory": 24,
+         "actualcoverageId": 3501,
+         "actualPriceAmount": 500.00
+        },
+        {
+        "contextId": 4004,
+        "dataAssignmentId": 10003,
+        "dataAssignmentModule": "BA4BJ351",
+         "actualOptid": 3503,
+         "actualCoverageCategory": 24,
+         "actualcoverageId": 3503,
+         "actualPriceAmount": 500.00
+        },
+        {
+        "contextId": 4005,
+        "dataAssignmentId": 10004,
+        "dataAssignmentModule": "BA4BJ346",
+         "actualOptid": 3503,
+         "actualCoverageCategory": 24,
+         "actualcoverageId": 3503,
+         "actualPriceAmount": 1000.00
+        }
+    
+    ]
+    
+},
+{"prsnIntnId": "444444444",
+    "planId": 3500,
+    "planBrndCd": "MDCL",
+    "trnsId": 4030,
+    "initialValue":
+        {
+         "contextId": 4004,
+         "actualOptid": 3501,
+         "actualCoverageCategory": 20,
+         "actualcoverageId": 3501,
+         "actualPriceAmount": 500.00
+        },
+     "finalAssignedValue":{
+        "contextId": 4007,
+        "actualOptid": 3503,
+        "actualCoverageCategory": 24,
+        "actualcoverageId": 3503,
+        "actualPriceAmount": 1000.00
+    },
+    "updatedContextValue":[{
+        "contextId": 4004,
+        "dataAssignmentId": 10001,
+        "dataAssignmentModule": "BA4BJ320",
+         "actualOptid": 3503,
+         "actualCoverageCategory": 20,
+         "actualcoverageId": 3501,
+         "actualPriceAmount": 500.00
+        },
+        {
+        "contextId": 4004,
+        "dataAssignmentId": 10002,
+        "dataAssignmentModule": "BA4BJ350",
+         "actualOptid": 3503,
+         "actualCoverageCategory": 24,
+         "actualcoverageId": 3501,
+         "actualPriceAmount": 500.00
+        },
+        {
+        "contextId": 4004,
+        "dataAssignmentId": 10003,
+        "dataAssignmentModule": "BA4BJ351",
+         "actualOptid": 3503,
+         "actualCoverageCategory": 24,
+         "actualcoverageId": 3503,
+         "actualPriceAmount": 500.00
+        },
+        {
+        "contextId": 4005,
+        "dataAssignmentId": 10004,
+        "dataAssignmentModule": "BA4BJ346",
+         "actualOptid": 3503,
+         "actualCoverageCategory": 24,
+         "actualcoverageId": 3503,
+         "actualPriceAmount": 1000.00
+        }
+    
+    ]
+    
+},
+{"prsnIntnId": "333333333",
+    "planId": 3500,
+    "planBrndCd": "MDCL",
+    "trnsId": 4030,
+    "initialValue":
+        {
+         "contextId": 4004,
+         "actualOptid": 3501,
+         "actualCoverageCategory": 20,
+         "actualcoverageId": 3501,
+         "actualPriceAmount": 500.00
+        },
+     "finalAssignedValue":{
+        "contextId": 4007,
+        "actualOptid": 3503,
+        "actualCoverageCategory": 24,
+        "actualcoverageId": 3503,
+        "actualPriceAmount": 1000.00
+    },
+    "updatedContextValue":[{
+        "contextId": 4004,
+        "dataAssignmentId": 10001,
+        "dataAssignmentModule": "BA4BJ320",
+         "actualOptid": 3503,
+         "actualCoverageCategory": 20,
+         "actualcoverageId": 3501,
+         "actualPriceAmount": 500.00
+        },
+        {
+        "contextId": 4004,
+        "dataAssignmentId": 10002,
+        "dataAssignmentModule": "BA4BJ350",
+         "actualOptid": 3503,
+         "actualCoverageCategory": 24,
+         "actualcoverageId": 3501,
+         "actualPriceAmount": 500.00
+        },
+        {
+        "contextId": 4004,
+        "dataAssignmentId": 10003,
+        "dataAssignmentModule": "BA4BJ351",
+         "actualOptid": 3503,
+         "actualCoverageCategory": 24,
+         "actualcoverageId": 3503,
+         "actualPriceAmount": 500.00
+        },
+        {
+        "contextId": 4005,
+        "dataAssignmentId": 10004,
+        "dataAssignmentModule": "BA4BJ346",
+         "actualOptid": 3503,
+         "actualCoverageCategory": 24,
+         "actualcoverageId": 3503,
+         "actualPriceAmount": 1000.00
+        }
+    
+    ]
+    
+},
+{"prsnIntnId": "222222222",
+    "planId": 3500,
+    "planBrndCd": "MDCL",
+    "trnsId": 4030,
+    "initialValue":
+        {
+         "contextId": 4004,
+         "actualOptid": 3501,
+         "actualCoverageCategory": 20,
+         "actualcoverageId": 3501,
+         "actualPriceAmount": 500.00
+        },
+     "finalAssignedValue":{
+        "contextId": 4007,
+        "actualOptid": 3503,
+        "actualCoverageCategory": 24,
+        "actualcoverageId": 3503,
+        "actualPriceAmount": 1000.00
+    },
+    "updatedContextValue":[{
+        "contextId": 4004,
+        "dataAssignmentId": 10001,
+        "dataAssignmentModule": "BA4BJ320",
+         "actualOptid": 3503,
+         "actualCoverageCategory": 20,
+         "actualcoverageId": 3501,
+         "actualPriceAmount": 500.00
+        },
+        {
+        "contextId": 4004,
+        "dataAssignmentId": 10002,
+        "dataAssignmentModule": "BA4BJ350",
+         "actualOptid": 3503,
+         "actualCoverageCategory": 24,
+         "actualcoverageId": 3501,
+         "actualPriceAmount": 500.00
+        },
+        {
+        "contextId": 4004,
+        "dataAssignmentId": 10003,
+        "dataAssignmentModule": "BA4BJ351",
+         "actualOptid": 3503,
+         "actualCoverageCategory": 24,
+         "actualcoverageId": 3503,
+         "actualPriceAmount": 500.00
+        },
+        {
+        "contextId": 4005,
+        "dataAssignmentId": 10004,
+        "dataAssignmentModule": "BA4BJ346",
+         "actualOptid": 3503,
+         "actualCoverageCategory": 24,
+         "actualcoverageId": 3503,
+         "actualPriceAmount": 1000.00
+        }
+    
+    ]
+    
+},
+{"prsnIntnId": "888888888",
+    "planId": 3500,
+    "planBrndCd": "MDCL",
+    "trnsId": 4030,
+    "initialValue":
+        {
+         "contextId": 4004,
+         "actualOptid": 3501,
+         "actualCoverageCategory": 20,
+         "actualcoverageId": 3501,
+         "actualPriceAmount": 500.00
+        },
+     "finalAssignedValue":{
+        "contextId": 4007,
+        "actualOptid": 3503,
+        "actualCoverageCategory": 24,
+        "actualcoverageId": 3503,
+        "actualPriceAmount": 1000.00
+    },
+    "updatedContextValue":[{
+        "contextId": 4004,
+        "dataAssignmentId": 10001,
+        "dataAssignmentModule": "BA4BJ320",
+         "actualOptid": 3503,
+         "actualCoverageCategory": 20,
+         "actualcoverageId": 3501,
+         "actualPriceAmount": 500.00
+        },
+        {
+        "contextId": 4004,
+        "dataAssignmentId": 10002,
+        "dataAssignmentModule": "BA4BJ350",
+         "actualOptid": 3503,
+         "actualCoverageCategory": 24,
+         "actualcoverageId": 3501,
+         "actualPriceAmount": 500.00
+        },
+        {
+        "contextId": 4004,
+        "dataAssignmentId": 10003,
+        "dataAssignmentModule": "BA4BJ351",
+         "actualOptid": 3503,
+         "actualCoverageCategory": 24,
+         "actualcoverageId": 3503,
+         "actualPriceAmount": 500.00
+        },
+        {
+        "contextId": 4005,
+        "dataAssignmentId": 10004,
+        "dataAssignmentModule": "BA4BJ346",
+         "actualOptid": 3503,
+         "actualCoverageCategory": 24,
+         "actualcoverageId": 3503,
+         "actualPriceAmount": 1000.00
+        }
+    
+    ]
+    
+},
+{"prsnIntnId": "111111111",
+    "planId": 3500,
+    "planBrndCd": "MDCL",
+    "trnsId": 4030,
+    "initialValue":
+        {
+         "contextId": 4004,
+         "actualOptid": 3501,
+         "actualCoverageCategory": 20,
+         "actualcoverageId": 3501,
+         "actualPriceAmount": 500.00
+        },
+     "finalAssignedValue":{
+        "contextId": 4007,
+        "actualOptid": 3503,
+        "actualCoverageCategory": 24,
+        "actualcoverageId": 3503,
+        "actualPriceAmount": 1000.00
+    },
+    "updatedContextValue":[{
+        "contextId": 4004,
+        "dataAssignmentId": 10001,
+        "dataAssignmentModule": "BA4BJ320",
+         "actualOptid": 3503,
+         "actualCoverageCategory": 20,
+         "actualcoverageId": 3501,
+         "actualPriceAmount": 500.00
+        },
+        {
+        "contextId": 4004,
+        "dataAssignmentId": 10002,
+        "dataAssignmentModule": "BA4BJ350",
+         "actualOptid": 3503,
+         "actualCoverageCategory": 24,
+         "actualcoverageId": 3501,
+         "actualPriceAmount": 500.00
+        },
+        {
+        "contextId": 4004,
+        "dataAssignmentId": 10003,
+        "dataAssignmentModule": "BA4BJ351",
+         "actualOptid": 3503,
+         "actualCoverageCategory": 24,
+         "actualcoverageId": 3503,
+         "actualPriceAmount": 500.00
+        },
+        {
+        "contextId": 4005,
+        "dataAssignmentId": 10004,
+        "dataAssignmentModule": "BA4BJ346",
+         "actualOptid": 3503,
+         "actualCoverageCategory": 24,
+         "actualcoverageId": 3503,
+         "actualPriceAmount": 1000.00
+        }
+    
+    ]
+    
+}]
+}
